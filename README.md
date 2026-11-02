@@ -34,14 +34,14 @@ small menu in the top panel. No window, no separate app.
 From a release zip:
 
 ```bash
-gnome-extensions install background-music-player@rahul.local.shell-extension.zip
+gnome-extensions install background-music-player@rahulrgd.github.io.shell-extension.zip
 ```
 
 Then log out and back in (required on Wayland for a newly installed
 extension) and enable it:
 
 ```bash
-gnome-extensions enable background-music-player@rahul.local
+gnome-extensions enable background-music-player@rahulrgd.github.io
 ```
 
 From source:
@@ -53,7 +53,7 @@ From source:
 ## Settings
 
 Open **Settings…** at the bottom of the menu (or
-`gnome-extensions prefs background-music-player@rahul.local`):
+`gnome-extensions prefs background-music-player@rahulrgd.github.io`):
 
 | Setting | Default |
 |---|---|

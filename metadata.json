@@ -1,7 +1,7 @@
 {
-  "uuid": "background-music-player@rahul.local",
+  "uuid": "background-music-player@rahulrgd.github.io",
   "name": "Background Music Player",
-  "description": "Play local music in the background from a top panel menu.",
+  "description": "Play local music in the background from a small top-panel menu, no window needed.\n\n- Play/pause, previous/next, seek bar, loop and shuffle\n- Its own volume (scroll on the panel icon; middle-click to play/pause)\n- Lists the music in your Music folder (optionally with subfolders)\n- Remembers track, position and volume across restarts; optional autoplay on login\n- Keeps playing on the lock screen\n- Media keys and GNOME's media controls via MPRIS\n\nNeeds the GStreamer plugins for your formats, e.g. gstreamer1.0-plugins-good, gstreamer1.0-plugins-ugly or gstreamer1.0-libav.",
   "shell-version": [
     "46"
   ],
@@ -10,5 +10,6 @@
     "unlock-dialog"
   ],
   "settings-schema": "org.gnome.shell.extensions.background-music-player",
+  "url": "https://github.com/Rahulrgd/bgm-player-gnome",
   "version-name": "1.0.0"
 }

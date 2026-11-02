@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Launch a nested GNOME Shell (Wayland) session for testing.
 # Inside it, open a terminal and run:
-#   gnome-extensions enable background-music-player@rahul.local
+#   gnome-extensions enable background-music-player@rahulrgd.github.io
 set -euo pipefail
 
 export MUTTER_DEBUG_DUMMY_MODE_SPECS="${MUTTER_DEBUG_DUMMY_MODE_SPECS:-1366x768}"

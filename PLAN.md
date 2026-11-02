@@ -1,7 +1,7 @@
 # Background Music Player — GNOME Shell Extension Plan
 
 > Target: GNOME Shell 46 (Wayland) · GJS 1.80 · GStreamer 1.24
-> UUID (proposed): `background-music-player@rahul.local`
+> UUID: `background-music-player@rahulrgd.github.io`
 
 ## Progress Tracker
 
@@ -318,6 +318,8 @@ Har message ek line ka JSON hoga.
 - [x] Version bump: `metadata.json` me `version-name: 1.0.0` (EGO `version` khud deta hai, isliye hata diya; khali `url` bhi hataya)
 - [x] Git: initial commit + local tag `v1.0.0`
 - [x] License: GPL-2.0-or-later (`LICENSE` + README)
+- [x] EGO ke liye UUID `background-music-player@rahulrgd.github.io` (apna namespace), `metadata.json` me `url` (GitHub) aur poora description; regressions + fresh zip install dobara pass
+- [ ] extensions.gnome.org par zip upload (reviewer notes: README ka "Notes for reviewers")
 
 **Done when:** `gnome-extensions install bmp.zip` se kisi doosri machine/account par bina manual steps ke chal jaye.
 
@@ -335,7 +337,7 @@ Wayland par main session me naya extension tabhi dikhta hai jab logout/login kar
 ```bash
 dbus-run-session -- gnome-shell --nested --wayland
 # andar ke terminal se:
-gnome-extensions enable background-music-player@rahul.local
+gnome-extensions enable background-music-player@rahulrgd.github.io
 ```
 Code badlne ke baad nested window band karke dobara chalao. Ye logout/login se kaafi tez hai.
 
@@ -354,7 +356,7 @@ gjs -m daemon/player-daemon.js
 
 ### Release zip
 ```bash
-./scripts/pack.sh      # → dist/background-music-player@rahul.local.shell-extension.zip
+./scripts/pack.sh      # → dist/background-music-player@rahulrgd.github.io.shell-extension.zip
 gnome-extensions install --force dist/*.zip
 ```
 
